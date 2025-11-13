@@ -1,0 +1,9 @@
+{
+  "siteUrl": "http://localhost:3000",
+  "postsToShow": 9,
+  "cookieConsent": false,
+  "darkModeSwitcher": false,
+  "i18n": "pt-BR",
+  "errorMessage": "Ops... algo deu errado. Tente novamente mais tarde ou entre em contato: contato@baros.com"
+}
+

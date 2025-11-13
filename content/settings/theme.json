@@ -1,0 +1,23 @@
+{
+  "colors": {
+    "primary": "cyan",
+    "roles": {
+      "cliente": "cyan-400",
+      "garcom": "amber-400",
+      "cozinha": "red-400",
+      "gerente": "green-400",
+      "artista": "purple-400"
+    }
+  },
+  "darkMode": true,
+  "postsSettings": {
+    "postsToShow": 9,
+    "postMaxW": "520"
+  },
+  "pagesSettings": {
+    "pageBottomPadding": 30,
+    "pageHeaderPadding": 22,
+    "pageMaxW": "1100"
+  }
+}
+

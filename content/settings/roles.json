@@ -1,0 +1,135 @@
+{
+  "roles": {
+    "cliente": {
+      "name": "Cliente",
+      "icon": "User",
+      "color": "cyan-400",
+      "colorBg": "cyan-900/50",
+      "views": {
+        "self": {
+          "tags": [
+            { "nome": "Cardápio", "icon": "Layout", "command": "ver cardápio" },
+            { "nome": "Minha Conta", "icon": "ShoppingCart", "command": "ver minha conta" },
+            { "nome": "Chamar Garçom", "icon": "Bell", "command": "chamar garçom" },
+            { "nome": "Enviar um Drink", "icon": "Award", "command": "enviar um drink" },
+            { "nome": "Avaliar", "icon": "Star", "command": "avaliar" },
+            { "nome": "Couvert", "icon": "Music", "command": "ver couvert" },
+            { "nome": "Gorjeta", "icon": "Heart", "command": "deixar gorjeta" },
+            { "nome": "Depoimento", "icon": "MessageSquare", "command": "deixar depoimento" },
+            { "nome": "Artista", "icon": "Mic", "command": "ver artista" }
+          ],
+          "applets": ["menu", "minha-conta", "avaliar", "cover-charge", "tips", "testimonials", "artist-night"]
+        },
+        "garcom": {
+          "tags": [
+            { "nome": "Chamar Garçom", "icon": "Bell", "command": "chamar garçom" },
+            { "nome": "Enviar Drink", "icon": "Award", "command": "enviar um drink" }
+          ],
+          "applets": ["enviar-drink"]
+        }
+      }
+    },
+    "garcom": {
+      "name": "Garçom",
+      "icon": "Coffee",
+      "color": "amber-400",
+      "colorBg": "amber-900/50",
+      "views": {
+        "self": {
+          "tags": [
+            { "nome": "Ver Mesas", "icon": "Grid", "command": "ver mesas" },
+            { "nome": "Pedidos Pendentes", "icon": "Clock", "command": "ver pedidos pendentes" },
+            { "nome": "Minhas Missões", "icon": "Trophy", "command": "minhas missões" },
+            { "nome": "Performance", "icon": "TrendingUp", "command": "minha performance" },
+            { "nome": "Ranking", "icon": "Award", "command": "ver ranking" }
+          ],
+          "applets": ["mesas", "chamados", "gamification", "performance-garcom", "ranking-board"]
+        },
+        "gerente": {
+          "tags": [
+            { "nome": "Performance da Equipe", "icon": "Users", "command": "performance da equipe" },
+            { "nome": "Ranking", "icon": "Award", "command": "ver ranking" },
+            { "nome": "Relatórios", "icon": "Download", "command": "relatórios" }
+          ],
+          "applets": ["performance-equipe", "ranking-board", "relatorios"]
+        }
+      }
+    },
+    "cozinha": {
+      "name": "Cozinha",
+      "icon": "ChefHat",
+      "color": "red-400",
+      "colorBg": "red-900/50",
+      "views": {
+        "self": {
+          "tags": [
+            { "nome": "Pedidos a Fazer", "icon": "ListOrdered", "command": "ver pedidos cozinha" },
+            { "nome": "Tempos", "icon": "Calendar", "command": "ver tempos de preparo" },
+            { "nome": "Estoque Baixo", "icon": "Package", "command": "ver estoque baixo" },
+            { "nome": "Ranking", "icon": "Award", "command": "ver ranking cozinha" }
+          ],
+          "applets": ["pedidos-cozinha", "tempos-cozinha", "estoque-cozinha", "ranking-board"]
+        },
+        "gerente": {
+          "tags": [
+            { "nome": "Performance da Cozinha", "icon": "BarChart2", "command": "performance cozinha" },
+            { "nome": "Ranking", "icon": "Award", "command": "ver ranking" }
+          ],
+          "applets": ["dashboard", "ranking-board"]
+        }
+      }
+    },
+    "gerente": {
+      "name": "Gerente",
+      "icon": "Shield",
+      "color": "green-400",
+      "colorBg": "green-900/50",
+      "views": {
+        "self": {
+          "tags": [
+            { "nome": "Dashboard", "icon": "BarChart2", "command": "ver dashboard" },
+            { "nome": "Performance da Equipe", "icon": "Users", "command": "performance da equipe" },
+            { "nome": "Ranking Global", "icon": "Trophy", "command": "ver ranking global" },
+            { "nome": "Board de Liderança", "icon": "Award", "command": "ver board de liderança" },
+            { "nome": "Metas", "icon": "Target", "command": "definir metas" },
+            { "nome": "Relatórios", "icon": "Download", "command": "relatórios" },
+            { "nome": "Estoque", "icon": "Package", "command": "ver estoque" }
+          ],
+          "applets": ["dashboard", "performance-equipe", "leaderboard", "ranking-board", "metas", "relatorios", "estoque-geral"]
+        },
+        "garcom": {
+          "tags": [
+            { "nome": "Ver Performance", "icon": "TrendingUp", "command": "ver performance garçom" },
+            { "nome": "Ranking Individual", "icon": "Award", "command": "ver ranking individual" }
+          ],
+          "applets": ["waiter-performance-view"]
+        },
+        "cozinha": {
+          "tags": [
+            { "nome": "Performance Cozinha", "icon": "BarChart2", "command": "performance cozinha" },
+            { "nome": "Ranking Cozinha", "icon": "Award", "command": "ver ranking cozinha" }
+          ],
+          "applets": ["dashboard", "ranking-board"]
+        }
+      }
+    },
+    "artista": {
+      "name": "Artista da Noite",
+      "icon": "Mic",
+      "color": "purple-400",
+      "colorBg": "purple-900/50",
+      "views": {
+        "self": {
+          "tags": [
+            { "nome": "Pedidos de Música", "icon": "Music", "command": "ver pedidos de música" },
+            { "nome": "Gorjetas", "icon": "Heart", "command": "ver gorjetas" },
+            { "nome": "Avaliações", "icon": "Star", "command": "ver avaliações" },
+            { "nome": "Meu Perfil", "icon": "User", "command": "ver meu perfil" }
+          ],
+          "applets": ["artist-night", "tips", "rating"]
+        }
+      }
+    }
+  }
+}
+
